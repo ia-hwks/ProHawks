@@ -1,0 +1,53 @@
+/* Hawkeyes in the NFL — Custom Theme & Utilities */
+
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #090A0C;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #232732;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #FFCD00;
+}
+
+.gold-glow {
+    box-shadow: 0 0 25px -4px rgba(255, 205, 0, 0.28);
+}
+
+@keyframes pulse-live {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.35;
+        transform: scale(1.18);
+    }
+}
+
+.live-dot {
+    animation: pulse-live 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.athletic-font {
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+}
+
+/* Visible keyboard focus ring aligned with Iowa Gold accent */
+button:focus-visible,
+a:focus-visible,
+select:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid #FFCD00;
+    outline-offset: 2px;
+}
