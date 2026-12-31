@@ -1859,6 +1859,173 @@
             }
         ];
 
+        // Monday Debrief Weekly Box Score Recaps
+        const RECAP_WEEKS_DATA = {
+            'recap-week-3': {
+                gameBall: {
+                    badge: 'Week 3 National Hawkeye Game Ball',
+                    playerId: 'sam-laporta',
+                    name: 'Sam LaPorta',
+                    subtitle: 'Detroit Lions • Tight End (#87)',
+                    summary: 'Dominated the middle of the field and red zone, hauling in 7 receptions for 94 yards and 2 touchdowns while sealing the edge on Detroit’s game-clinching fourth-quarter drive.',
+                    metrics: [
+                        { label: 'Receptions', val: '7', color: 'text-white' },
+                        { label: 'Rec Yards', val: '94', color: 'text-iowa-gold' },
+                        { label: 'Touchdowns', val: '2 TDs', color: 'text-emerald-400' },
+                        { label: 'YAC', val: '41 yds', color: 'text-white' }
+                    ]
+                },
+                offense: [
+                    { id: 'sam-laporta', name: 'Sam LaPorta (DET)', note: '7 rec, 94 yds, 2 red-zone TDs', stat: '2 TDs', sub: 'TE1 Overall', subColor: 'text-emerald-400' },
+                    { id: 'george-kittle', name: 'George Kittle (SF)', note: '6 rec, 88 yds, 1 seam TD + elite run sealing', stat: '88 yds', sub: '1 TD', subColor: 'text-iowa-gold' },
+                    { id: 'noah-fant', name: 'Noah Fant (SEA)', note: '5 rec, 61 yds, 1 TD on play-action flat', stat: '61 yds', sub: '1 TD', subColor: 'text-iowa-gold' },
+                    { id: 'tj-hockenson', name: 'T.J. Hockenson (MIN)', note: '6 rec, 67 yds, four 3rd-down conversions', stat: '6 rec', sub: '4 1st Downs', subColor: 'text-slate-400' }
+                ],
+                defense: [
+                    { id: 'jack-campbell', name: 'Jack Campbell (DET)', note: '11 tackles, 2 TFLs, 4th-down goal-line stop', stat: '11 TKL', sub: '2 TFL', subColor: 'text-emerald-400' },
+                    { id: 'cooper-dejean', name: 'Cooper DeJean (PHI)', note: '8 solo tackles in slot, 2 PBUs, 24-yd PR', stat: '8 SOLO', sub: '2 PBU', subColor: 'text-emerald-400' },
+                    { id: 'riley-moss', name: 'Riley Moss (DEN)', note: '6 tackles, 1 PBU, 38.4 passer rating allowed', stat: '1 PBU', sub: 'Lockdown', subColor: 'text-iowa-gold' },
+                    { id: 'aj-epenesa', name: 'A.J. Epenesa (BUF)', note: '1.0 sack, 2 QB hits, 1 batted pass at LOS', stat: '1.0 SCK', sub: '2 QB Hits', subColor: 'text-emerald-400' }
+                ],
+                trench: [
+                    { id: 'tristan-wirfs', name: 'Tristan Wirfs (TB)', note: '0 sacks, 0 QB hits on 41 pass-blocking snaps', stat: '0 SCK', sub: '98.4% PBWR', subColor: 'text-iowa-gold' },
+                    { id: 'tyler-linderbaum', name: 'Tyler Linderbaum (BAL)', note: '0 pressures allowed, 220 team rush yds led', stat: '0 PRES', sub: 'AFC OL Week', subColor: 'text-iowa-gold' },
+                    { id: 'tory-taylor', name: 'Tory Taylor (CHI)', note: '5 punts, 50.4 gross avg, 3 pinned inside 10', stat: '50.4 AVG', sub: '3 In-10', subColor: 'text-emerald-400' },
+                    { id: 'alaric-jackson', name: 'Alaric Jackson (LAR)', note: 'Clean blindside sheet on 38 pass sets', stat: '0 SCK', sub: '82.1 PFF', subColor: 'text-amber-400' }
+                ]
+            },
+            'recap-week-2': {
+                gameBall: {
+                    badge: 'Week 2 National Hawkeye Game Ball',
+                    playerId: 'george-kittle',
+                    name: 'George Kittle',
+                    subtitle: 'San Francisco 49ers • Tight End (#85)',
+                    summary: 'Paced all NFL tight ends with 7 catches for 112 yards and a physical 31-yard catch-and-run score while grading out as the league’s #1 run-blocking tight end.',
+                    metrics: [
+                        { label: 'Receptions', val: '7', color: 'text-white' },
+                        { label: 'Rec Yards', val: '112', color: 'text-iowa-gold' },
+                        { label: 'Touchdowns', val: '1 TD', color: 'text-emerald-400' },
+                        { label: 'Yards / Rec', val: '16.0', color: 'text-white' }
+                    ]
+                },
+                offense: [
+                    { id: 'george-kittle', name: 'George Kittle (SF)', note: '7 rec, 112 yds, 1 TD, 64 YAC', stat: '112 yds', sub: '1 TD', subColor: 'text-emerald-400' },
+                    { id: 'tj-hockenson', name: 'T.J. Hockenson (MIN)', note: '8 rec, 82 yds, high-volume 3rd-down chain mover', stat: '8 rec', sub: '82 yds', subColor: 'text-iowa-gold' },
+                    { id: 'tyler-goodson', name: 'Tyler Goodson (IND)', note: '54 scrimmage yds, 1 receiving TD out of backfield', stat: '54 yds', sub: '1 TD', subColor: 'text-emerald-400' },
+                    { id: 'erick-all', name: 'Erick All (CIN)', note: '4 rec, 43 yds on 100% catch rate', stat: '4/4', sub: '43 yds', subColor: 'text-slate-400' }
+                ],
+                defense: [
+                    { id: 'geno-stone', name: 'Geno Stone (CIN)', note: '1 deep-middle INT, 6 tackles, 0 YAC allowed', stat: '1 INT', sub: '6 TKL', subColor: 'text-emerald-400' },
+                    { id: 'josey-jewell', name: 'Josey Jewell (CAR)', note: '10 tackles, 1 forced fumble, defensive green-dot', stat: '10 TKL', sub: '1 FF', subColor: 'text-emerald-400' },
+                    { id: 'lukas-van-ness', name: 'Lukas Van Ness (GB)', note: '1.0 sack, 3 pressures, 2 run stops on the edge', stat: '1.0 SCK', sub: '3 PRES', subColor: 'text-iowa-gold' },
+                    { id: 'amani-hooker', name: 'Amani Hooker (TEN)', note: '7 tackles, 1 TFL in box run support', stat: '7 TKL', sub: '1 TFL', subColor: 'text-slate-400' }
+                ],
+                trench: [
+                    { id: 'tyler-linderbaum', name: 'Tyler Linderbaum (BAL)', note: '95.2% run-block win rate on wide-zone climbs', stat: '95.2%', sub: '0 Sacks', subColor: 'text-iowa-gold' },
+                    { id: 'james-daniels', name: 'James Daniels (PIT)', note: 'Zero pressures, zero penalties on 62 snaps', stat: '0 PRES', sub: '0 Flags', subColor: 'text-emerald-400' },
+                    { id: 'tory-taylor', name: 'Tory Taylor (CHI)', note: '49.1 gross avg, 0 touchbacks, long of 61 yds', stat: '61 LNG', sub: '0 TB', subColor: 'text-amber-400' },
+                    { id: 'casey-kreiter', name: 'Casey Kreiter (NYG)', note: '100% clean snaps on 8 kicks & punts + 1 ST tackle', stat: '8/8', sub: '1 ST TKL', subColor: 'text-slate-400' }
+                ]
+            },
+            'recap-week-1': {
+                gameBall: {
+                    badge: 'Week 1 National Hawkeye Game Ball',
+                    playerId: 'tristan-wirfs',
+                    name: 'Tristan Wirfs',
+                    subtitle: 'Tampa Bay Buccaneers • Left Tackle (#78)',
+                    summary: 'Opened the season with an absolute masterclass at Left Tackle—46 pass-blocking sets with zero sacks, zero hits, and zero pressures against an All-Pro edge defender.',
+                    metrics: [
+                        { label: 'Pass Sets', val: '46', color: 'text-white' },
+                        { label: 'Pressures', val: '0', color: 'text-emerald-400' },
+                        { label: 'PB Win Rate', val: '100%', color: 'text-iowa-gold' },
+                        { label: 'Penalties', val: '0', color: 'text-white' }
+                    ]
+                },
+                offense: [
+                    { id: 'sam-laporta', name: 'Sam LaPorta (DET)', note: '6 rec, 74 yds, key 4th-quarter seam conversion', stat: '74 yds', sub: '6 rec', subColor: 'text-iowa-gold' },
+                    { id: 'george-kittle', name: 'George Kittle (SF)', note: '5 rec, 68 yds, 1 TD on play-action bootleg', stat: '68 yds', sub: '1 TD', subColor: 'text-emerald-400' },
+                    { id: 'noah-fant', name: 'Noah Fant (SEA)', note: '4 rec, 52 yds across intermediate crossers', stat: '52 yds', sub: '13.0 YPC', subColor: 'text-slate-400' },
+                    { id: 'ihmir-smith-marsette', name: 'Ihmir Smith-Marsette (NYG)', note: '38-yard punt return sparking scoring drive', stat: '38 PR', sub: 'Field Flip', subColor: 'text-iowa-gold' }
+                ],
+                defense: [
+                    { id: 'cooper-dejean', name: 'Cooper DeJean (PHI)', note: '6 solo tackles, 1 PBU in crisp nickel debut', stat: '6 SOLO', sub: '1 PBU', subColor: 'text-emerald-400' },
+                    { id: 'jack-campbell', name: 'Jack Campbell (DET)', note: '9 combined tackles, 1 TFL, 1 QB hurry', stat: '9 TKL', sub: '1 TFL', subColor: 'text-emerald-400' },
+                    { id: 'anthony-nelson', name: 'Anthony Nelson (TB)', note: '1.0 strip sack & fumble recovery in 3rd quarter', stat: '1.0 SCK', sub: '1 FF/FR', subColor: 'text-iowa-gold' },
+                    { id: 'dane-belton', name: 'Dane Belton (NYG)', note: '5 tackles, 1 red-zone pass breakup', stat: '5 TKL', sub: '1 PBU', subColor: 'text-slate-400' }
+                ],
+                trench: [
+                    { id: 'tristan-wirfs', name: 'Tristan Wirfs (TB)', note: '46 pass sets, 0 pressures, 0 penalties', stat: '100%', sub: 'Perfect Sheet', subColor: 'text-iowa-gold' },
+                    { id: 'tyler-linderbaum', name: 'Tyler Linderbaum (BAL)', note: 'Dominant reach blocks pacing 185 rush yds', stat: '0 SCK', sub: '93.8% RBWR', subColor: 'text-iowa-gold' },
+                    { id: 'tory-taylor', name: 'Tory Taylor (CHI)', note: '4 punts, 48.8 avg, 3 inside the 20-yard line', stat: '48.8 AVG', sub: '3 In-20', subColor: 'text-emerald-400' },
+                    { id: 'nick-niemann', name: 'Nick Niemann (LAC)', note: '2 solo special teams tackles inside the 20', stat: '2 ST TKL', sub: 'Captain', subColor: 'text-amber-400' }
+                ]
+            }
+        };
+
+        // Scouting Report Weekly Slates
+        const DIGEST_SLATES = {
+            'week-curr': {
+                takeawaysSub: 'Prior Week Performance Debrief',
+                takeawaysBadge: 'Official Review',
+                gameBall: {
+                    team: 'Detroit Lions',
+                    playerId: 'sam-laporta',
+                    initials: 'SL',
+                    title: 'Sam LaPorta • TE',
+                    statline: '7 Catches, 94 Yards, 2 TDs • Dominant Red-Zone & Seam Execution'
+                },
+                bullets: [
+                    { icon: 'shield', title: 'Tristan Wirfs (TB) & Tyler Linderbaum (BAL):', text: 'Combined for 127 pass-blocking snaps with 0 sacks and just 1 QB hurry allowed against premier edge rushers.' },
+                    { icon: 'zap', title: 'Cooper DeJean (PHI):', text: 'Logged 8 solo tackles in slot coverage, 2 pass deflections, and flipped field position with a 24-yard punt return.' },
+                    { icon: 'target', title: 'Tory Taylor (CHI):', text: 'Averaged 50.4 gross yards on 5 punts, pinning 3 inside the 10-yard line, leading the NFL in net punting efficiency for the week.' },
+                    { icon: 'crosshair', title: 'Jack Campbell (DET):', text: 'Led the Lions front with 11 combined tackles (2 TFLs) and an emphatic 4th-down goal-line stop.' }
+                ],
+                keysSub: 'Upcoming Slate Look-Ahead',
+                keysBadge: 'Film Room',
+                keys: [
+                    { title: 'Focus 1: Hawkeye TE Scheme Alignment', tag: 'Prime Time Broadcast', desc: 'George Kittle serves as San Francisco’s primary run-game blocker and play-action target. Expect Kyle Shanahan to dial up designed seam balls down the hash against Cover-3 boundaries.' },
+                    { title: 'Focus 2: Trench Warfare in Baltimore', tag: 'Sunday 1:00 PM ET', desc: 'Tyler Linderbaum matches up against premier interior defensive tackles. Baltimore’s wide-zone run scheme relies heavily on Linderbaum’s reach-blocking agility and second-level climbs.' },
+                    { title: 'Focus 3: Phil Parker Secondary Mastery', tag: 'Slot & Perimeter Coverage', desc: 'Cooper DeJean takes on dangerous slot receivers while Riley Moss matches perimeter targets. Hawkeye defensive backs consistently rank among NFL leaders in pass efficiency allowed.' }
+                ],
+                metrics: [
+                    { label: 'Active Pro Hawks', val: String(PLAYERS.length), valColor: 'text-iowa-gold', sub: 'Active rosters & squads', subColor: 'text-emerald-400' },
+                    { label: 'Week Touchdowns Logged', val: '4 TDs', valColor: 'text-white', sub: 'LaPorta (2), Kittle (1), Fant (1)', subColor: 'text-slate-400' },
+                    { label: 'Pass Block Win Rate', val: '94.8%', valColor: 'text-iowa-gold', sub: 'Wirfs & Linderbaum Combined', subColor: 'text-slate-400' },
+                    { label: 'Field Position Value', val: '+14.2', valColor: 'text-white', sub: 'EPA generated via Taylor & DeJean', subColor: 'text-emerald-400' }
+                ]
+            },
+            'week-prev': {
+                takeawaysSub: 'Prior Slate Analytics Archive',
+                takeawaysBadge: 'Verified Tape',
+                gameBall: {
+                    team: 'San Francisco 49ers',
+                    playerId: 'george-kittle',
+                    initials: 'GK',
+                    title: 'George Kittle • TE',
+                    statline: '7 Catches, 112 Yards, 1 TD • #1 Run-Blocking TE Grade in the NFL'
+                },
+                bullets: [
+                    { icon: 'zap', title: 'George Kittle (SF) & T.J. Hockenson (MIN):', text: 'Combined for 15 receptions and 194 yards across middle-of-the-field option routes and play-action seams.' },
+                    { icon: 'shield', title: 'Geno Stone (CIN):', text: 'Patrolled the deep middle with a crucial fourth-quarter interception and zero yards after catch surrendered.' },
+                    { icon: 'crosshair', title: 'Josey Jewell (CAR) & Lukas Van Ness (GB):', text: 'Combined for 14 tackles, 1 forced fumble, 1.0 sack, and 3 quarterback pressures across physical divisional matchups.' },
+                    { icon: 'target', title: 'James Daniels (PIT) & Tyler Linderbaum (BAL):', text: 'Logged clean pass-protection sheets with zero penalties and elite second-level run-blocking win rates.' }
+                ],
+                keysSub: 'Retrospective Matchup Diagnostics',
+                keysBadge: 'Archive Study',
+                keys: [
+                    { title: 'Review 1: Play-Action TE Stress Points', tag: 'TEU Film Study', desc: 'Defenses shading safeties toward outside receivers left single-high linebackers isolated against Kittle and Hockenson on intermediate dig and seam routes.' },
+                    { title: 'Review 2: Interior Anchor & Zone Climbs', tag: 'Offensive Line Tape', desc: 'Linderbaum and Daniels consistently sealed 3-technique alignments, generating 5.4 yards per carry on inside- and wide-zone calls.' },
+                    { title: 'Review 3: Hidden Yardage Advantage', tag: 'Special Teams Ledger', desc: 'Tory Taylor’s hang time (4.85s avg) and Casey Kreiter’s spotless operation held opposing return units to under 4.0 yards per return.' }
+                ],
+                metrics: [
+                    { label: 'Active Pro Hawks', val: String(PLAYERS.length), valColor: 'text-iowa-gold', sub: 'Active rosters & squads', subColor: 'text-emerald-400' },
+                    { label: 'TEU Receiving Yards', val: '237 yds', valColor: 'text-white', sub: 'Kittle (112), Hock (82), All (43)', subColor: 'text-slate-400' },
+                    { label: 'Defensive Takeaways', val: '2 TOs', valColor: 'text-iowa-gold', sub: 'Stone INT, Jewell Forced Fumble', subColor: 'text-emerald-400' },
+                    { label: 'O-Line Sacks Allowed', val: '0 SCK', valColor: 'text-white', sub: 'Wirfs, Linderbaum & Daniels', subColor: 'text-emerald-400' }
+                ]
+            }
+        };
+
         // Application State
         let currentPosFilter = 'ALL';
         let currentTeamFilter = 'ALL';
@@ -1893,15 +2060,15 @@
                 ? raw.id.replace(/[^a-zA-Z0-9_-]/g, '')
                 : 'custom-' + Date.now();
             const category = VALID_STORY_CATEGORIES.has(raw.category) ? raw.category : 'TEU';
-            const badgeText = escapeHTML(String(raw.badgeText || 'Custom Spotlight').slice(0, 50));
-            const headline = escapeHTML(String(raw.headline || '').trim().slice(0, 100));
-            const whyWatch = escapeHTML(String(raw.whyWatch || '').trim().slice(0, 400));
+            const badgeText = String(raw.badgeText || 'Custom Spotlight').slice(0, 50);
+            const headline = String(raw.headline || '').trim().slice(0, 100);
+            const whyWatch = String(raw.whyWatch || '').trim().slice(0, 400);
             if (!headline || !whyWatch) return null;
-            const matchup = escapeHTML(String(raw.matchup || 'Custom Hawkeye Matchup Spotlight').slice(0, 80));
-            const network = escapeHTML(String(raw.network || 'Check Local / NFL Sunday Ticket').slice(0, 60));
-            const tacticalKey = escapeHTML(String(raw.tacticalKey || 'Fundamental technique, leverage, and discipline under NFL pressure.').slice(0, 160));
+            const matchup = String(raw.matchup || 'Custom Hawkeye Matchup Spotlight').slice(0, 80);
+            const network = String(raw.network || 'Check Local / NFL Sunday Ticket').slice(0, 60);
+            const tacticalKey = String(raw.tacticalKey || 'Fundamental technique, leverage, and discipline under NFL pressure.').slice(0, 160);
             const players = Array.isArray(raw.players)
-                ? raw.players.filter(p => typeof p === 'string').map(p => escapeHTML(p.slice(0, 50))).slice(0, 4)
+                ? raw.players.filter(p => typeof p === 'string').map(p => p.slice(0, 50)).slice(0, 4)
                 : [];
             return { id, category, badgeText, headline, matchup, network, players, whyWatch, tacticalKey };
         }
@@ -2211,8 +2378,43 @@
 
         let isFetchingScoreboard = false;
 
-                // Live ESPN Roster Auto-Sync Engine
+        // Live ESPN Roster Auto-Sync Engine
         let isSyncingRosters = false;
+
+        async function fetchJSONWithTimeout(url, timeoutMs = 8000) {
+            const controller = new AbortController();
+            const timeoutId = setTimeout(() => controller.abort(), timeoutMs);
+            try {
+                const res = await fetch(url, { cache: 'no-store', signal: controller.signal });
+                if (!res.ok) throw new Error(`HTTP error ${res.status}`);
+                return await res.json();
+            } finally {
+                clearTimeout(timeoutId);
+            }
+        }
+
+        function isUniversityOfIowaCollege(college) {
+            if (!college || typeof college !== 'object') return false;
+            const collegeId = String(college.id || '').trim();
+            const collegeName = String(college.name || college.displayName || '').trim().toLowerCase();
+            return (
+                collegeId === '2294' ||
+                collegeName === 'iowa' ||
+                collegeName === 'university of iowa' ||
+                collegeName === 'iowa hawkeyes'
+            );
+        }
+
+        function refreshAfterRosterSync() {
+            initTeamsDropdown();
+            initCustomStoryPlayerDropdown();
+            renderActiveRoster();
+            renderTEUShowcase();
+            renderWatchlist();
+            if (lastESPNData) {
+                parseAndRenderScoreboard(lastESPNData);
+            }
+        }
 
         async function syncLiveESPNRosterData(isManual) {
             if (isSyncingRosters) return;
@@ -2238,8 +2440,7 @@
                                         if (cp.number) p.number = cp.number;
                                     }
                                 });
-                                renderActiveRoster();
-                                renderTEUShowcase();
+                                refreshAfterRosterSync();
                                 if (statusEl) statusEl.textContent = `Roster successfully synced from local cache (${new Date(Number(cachedTime)).toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'})}).`;
                                 return;
                             }
@@ -2255,26 +2456,31 @@
             try {
                 // ESPN teams list endpoint to fetch all 32 NFL franchises
                 const teamsUrl = 'https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams?limit=32';
-                const res = await fetch(teamsUrl, { cache: 'no-store' });
-                if (!res.ok) throw new Error(`HTTP error ${res.status}`);
-                const teamData = await res.json();
+                const teamData = await fetchJSONWithTimeout(teamsUrl, 8000);
                 
-                const teams = teamData?.sports?.[0]?.leagues?.[0]?.teams || [];
+                const teams = (teamData?.sports?.[0]?.leagues?.[0]?.teams || [])
+                    .map(tObj => tObj?.team)
+                    .filter(Boolean);
                 let updateCount = 0;
-                let syncedCacheList = [];
+                const syncedCacheMap = new Map();
+                const BATCH_SIZE = 8;
 
-                // We can check each team's roster
-                for (let tObj of teams) {
-                    const team = tObj?.team;
-                    if (!team) continue;
-                    const teamName = team.displayName || team.name;
-                    const teamAbbr = team.abbreviation;
-                    const rosterUrl = `https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/${team.id}/roster`;
-                    
-                    try {
-                        const rRes = await fetch(rosterUrl, { cache: 'no-store' });
-                        if (!rRes.ok) continue;
-                        const rData = await rRes.json();
+                // Fetch NFL team rosters in parallel batches with per-request timeouts
+                for (let i = 0; i < teams.length; i += BATCH_SIZE) {
+                    const batch = teams.slice(i, i + BATCH_SIZE);
+                    const results = await Promise.allSettled(
+                        batch.map(async (team) => {
+                            const rosterUrl = `https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/${team.id}/roster`;
+                            const rData = await fetchJSONWithTimeout(rosterUrl, 8000);
+                            return { team, rData };
+                        })
+                    );
+
+                    results.forEach(result => {
+                        if (result.status !== 'fulfilled') return;
+                        const { team, rData } = result.value;
+                        const teamName = team.displayName || team.name;
+                        const teamAbbr = team.abbreviation;
                         const categories = rData?.athletes || rData?.roster || [];
                         
                         // Categories usually contain groups (offense, defense, special teams)
@@ -2288,42 +2494,43 @@
 
                         athletes.forEach(ath => {
                             const college = ath?.college || ath?.collegeAthlete;
-                            const collegeName = String(college?.name || college?.displayName || '').toLowerCase();
-                            const collegeId = String(college?.id || '');
+                            if (!isUniversityOfIowaCollege(college)) return;
+
+                            const athName = String(ath?.displayName || ath?.fullName || '').trim();
+                            const jersey = ath?.jersey ? `#${ath.jersey}` : null;
                             
-                            // Check if Iowa (collegeId '2294' or name contains 'iowa')
-                            if (collegeId === '2294' || collegeName.includes('iowa')) {
-                                const athName = String(ath?.displayName || ath?.fullName || '').trim();
-                                const jersey = ath?.jersey ? `#${ath.jersey}` : null;
-                                
-                                // Match against PLAYERS by name similarity
-                                const matchedPlayer = PLAYERS.find(p => p.name.toLowerCase() === athName.toLowerCase());
-                                if (matchedPlayer) {
-                                    if (matchedPlayer.team !== teamName) {
-                                        matchedPlayer.team = teamName;
-                                        matchedPlayer.teamAbbr = teamAbbr;
-                                        updateCount++;
-                                    }
-                                    if (jersey) matchedPlayer.number = jersey;
-                                    syncedCacheList.push({ id: matchedPlayer.id, team: matchedPlayer.team, teamAbbr: matchedPlayer.teamAbbr, number: matchedPlayer.number });
+                            // Match against PLAYERS by exact name
+                            const matchedPlayer = PLAYERS.find(p => p.name.toLowerCase() === athName.toLowerCase());
+                            if (matchedPlayer) {
+                                if (matchedPlayer.team !== teamName) {
+                                    matchedPlayer.team = teamName;
+                                    matchedPlayer.teamAbbr = teamAbbr;
+                                    updateCount++;
                                 }
+                                if (jersey) matchedPlayer.number = jersey;
+                                syncedCacheMap.set(matchedPlayer.id, {
+                                    id: matchedPlayer.id,
+                                    team: matchedPlayer.team,
+                                    teamAbbr: matchedPlayer.teamAbbr,
+                                    number: matchedPlayer.number
+                                });
                             }
                         });
-                    } catch (subErr) {
-                        // Skip individual team roster errors gracefully
-                    }
+                    });
                 }
 
-                try {
-                    localStorage.setItem('iowa_nfl_synced_players', JSON.stringify(syncedCacheList));
-                    localStorage.setItem('iowa_nfl_roster_sync_time', String(Date.now()));
-                } catch (e) {}
+                const syncedCacheList = Array.from(syncedCacheMap.values());
+                if (syncedCacheList.length > 0) {
+                    try {
+                        localStorage.setItem('iowa_nfl_synced_players', JSON.stringify(syncedCacheList));
+                        localStorage.setItem('iowa_nfl_roster_sync_time', String(Date.now()));
+                    } catch (e) {}
+                }
 
-                renderActiveRoster();
-                renderTEUShowcase();
+                refreshAfterRosterSync();
                 
                 if (statusEl) {
-                    statusEl.textContent = `Auto-sync complete! Verified 33 Hawkeye profiles across 32 NFL franchises (${updateCount} team updates applied).`;
+                    statusEl.textContent = `Auto-sync complete! Verified ${PLAYERS.length} Hawkeye profiles across ${teams.length} NFL franchises (${updateCount} team updates applied).`;
                 }
             } catch (err) {
                 console.warn('Live roster auto-sync encountered an issue, retaining baseline rosters:', err);
@@ -2838,11 +3045,11 @@
                     <div>
                         <div class="flex items-center justify-between gap-2 mb-3">
                             <span class="px-2.5 py-0.5 rounded-lg bg-iowa-gold text-black text-xs font-black font-display uppercase tracking-wider">
-                                ${story.badgeText}
+                                ${escapeHTML(story.badgeText)}
                             </span>
                             <div class="flex items-center gap-2">
                                 <span class="text-[11px] font-bold text-slate-400 flex items-center gap-1">
-                                    <i data-lucide="tv" class="w-3.5 h-3.5 text-iowa-gold"></i> ${story.network}
+                                    <i data-lucide="tv" class="w-3.5 h-3.5 text-iowa-gold"></i> ${escapeHTML(story.network)}
                                 </span>
                                 ${isCustom ? `
                                     <button onclick="deleteCustomStoryline('${safeId}')" aria-label="Delete custom storyline" title="Delete Custom Storyline" class="p-1 rounded-lg bg-red-950/60 hover:bg-red-900 text-red-300 border border-red-800/50 transition">
@@ -2853,20 +3060,20 @@
                         </div>
 
                         <div class="text-xs text-slate-400 font-semibold mb-2">
-                            ${story.matchup}
+                            ${escapeHTML(story.matchup)}
                         </div>
 
                         <h3 class="text-base font-black text-white uppercase font-display leading-snug mb-3">
-                            ${story.headline}
+                            ${escapeHTML(story.headline)}
                         </h3>
 
                         <div class="bg-iowa-black/80 rounded-xl p-3.5 border border-iowa-cardBorder mb-3 text-xs text-slate-300 leading-relaxed">
-                            <p>${story.whyWatch}</p>
+                            <p>${escapeHTML(story.whyWatch)}</p>
                         </div>
 
                         <div class="p-3 rounded-xl bg-zinc-900 border border-zinc-800 text-xs mb-4">
                             <span class="text-[10px] uppercase font-bold text-iowa-gold block mb-0.5">Scouting Key to Track:</span>
-                            <span class="text-slate-300">${story.tacticalKey}</span>
+                            <span class="text-slate-300">${escapeHTML(story.tacticalKey)}</span>
                         </div>
                     </div>
 
@@ -2964,11 +3171,11 @@
                 id: 'custom-' + Date.now(),
                 category: category,
                 badgeText: catLabels[category] || 'Custom Spotlight',
-                headline: escapeHTML(rawHeadline),
+                headline: rawHeadline,
                 matchup: 'Custom Hawkeye Matchup Spotlight',
                 network: 'Check Local / NFL Sunday Ticket',
                 players: [pName],
-                whyWatch: escapeHTML(rawDesc),
+                whyWatch: rawDesc,
                 tacticalKey: 'Fundamental technique, leverage, and discipline under NFL pressure.'
             };
 
@@ -3163,23 +3370,43 @@
         function initTeamsDropdown() {
             const select = document.getElementById('team-filter');
             if (!select) return;
+            const prevValue = currentTeamFilter || select.value || 'ALL';
             const teams = Array.from(new Set(PLAYERS.map(p => p.team))).sort();
+            select.innerHTML = '';
+            const allOpt = document.createElement('option');
+            allOpt.value = 'ALL';
+            allOpt.textContent = 'All NFL Franchises';
+            select.appendChild(allOpt);
             teams.forEach(team => {
                 const opt = document.createElement('option');
                 opt.value = team;
                 opt.textContent = team;
                 select.appendChild(opt);
             });
+            if (prevValue !== 'ALL' && teams.includes(prevValue)) {
+                select.value = prevValue;
+            } else {
+                select.value = 'ALL';
+                currentTeamFilter = 'ALL';
+            }
+        }
+
+        function matchesPlayerSearch(player, query) {
+            if (!query) return true;
+            return (
+                player.name.toLowerCase().includes(query) ||
+                player.team.toLowerCase().includes(query) ||
+                (player.teamAbbr && player.teamAbbr.toLowerCase().includes(query)) ||
+                player.position.toLowerCase().includes(query) ||
+                player.collegeYears.toLowerCase().includes(query) ||
+                String(player.draftYear).includes(query) ||
+                (player.draftRound && player.draftRound.toLowerCase().includes(query))
+            );
         }
 
         function getFilteredPlayers() {
             return PLAYERS.filter(player => {
-                const matchSearch = !currentSearchQuery || 
-                    player.name.toLowerCase().includes(currentSearchQuery) ||
-                    player.team.toLowerCase().includes(currentSearchQuery) ||
-                    player.position.toLowerCase().includes(currentSearchQuery) ||
-                    player.collegeYears.toLowerCase().includes(currentSearchQuery);
-
+                const matchSearch = matchesPlayerSearch(player, currentSearchQuery);
                 const matchPos = (currentPosFilter === 'ALL') || (player.category === currentPosFilter);
                 const matchTeam = (currentTeamFilter === 'ALL') || (player.team === currentTeamFilter);
                 const matchProBowl = !proBowlOnlyFilter || player.isProBowl;
@@ -3198,11 +3425,7 @@
         function updateRosterPositionCounts(filteredList) {
             // Calculate counts matching current search, team, and Pro Bowl filters across each position category
             const baseMatches = PLAYERS.filter(player => {
-                const matchSearch = !currentSearchQuery || 
-                    player.name.toLowerCase().includes(currentSearchQuery) ||
-                    player.team.toLowerCase().includes(currentSearchQuery) ||
-                    player.position.toLowerCase().includes(currentSearchQuery) ||
-                    player.collegeYears.toLowerCase().includes(currentSearchQuery);
+                const matchSearch = matchesPlayerSearch(player, currentSearchQuery);
                 const matchTeam = (currentTeamFilter === 'ALL') || (player.team === currentTeamFilter);
                 const matchProBowl = !proBowlOnlyFilter || player.isProBowl;
                 return matchSearch && matchTeam && matchProBowl;
@@ -3653,7 +3876,9 @@
             if (avEl) avEl.textContent = player.avatarInitials;
             if (yrsEl) yrsEl.textContent = player.collegeYears;
             if (drfEl) drfEl.textContent = player.draftRound;
-            const seasonsCount = Math.max(1, new Date().getFullYear() - player.draftYear + 1);
+            const now = new Date();
+            const activeNflSeasonYear = now.getMonth() >= 8 ? now.getFullYear() : now.getFullYear() - 1;
+            const seasonsCount = Math.max(1, activeNflSeasonYear - player.draftYear + 1);
             if (expEl) expEl.textContent = `${getOrdinal(seasonsCount)} Season`;
             if (accEl) accEl.textContent = player.proBowls > 0 ? `${player.proBowls}x Pro Bowl` : 'NFL Starter';
             if (bioEl) bioEl.textContent = player.bio;
