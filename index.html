@@ -44,7 +44,7 @@
     <script src="https://unpkg.com/lucide@latest"></script>
     
     <!-- GoatCounter Telemetry -->
-    <script data-goatcounter="https://iahwks.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+    <script id="goatcounter-script" data-goatcounter="https://ia-hwks.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
     
     <style>
         ::-webkit-scrollbar { width: 6px; height: 6px; }
@@ -2144,6 +2144,40 @@
             }
         }
 
+        const pendingTelemetryEvents = [];
+        let telemetryFlushAttached = false;
+
+        function flushPendingTelemetryEvents() {
+            if (!(window.goatcounter && typeof window.goatcounter.count === 'function')) return;
+            while (pendingTelemetryEvents.length > 0) {
+                const evt = pendingTelemetryEvents.shift();
+                try {
+                    window.goatcounter.count(evt);
+                } catch (e) {}
+            }
+        }
+
+        function trackEvent(path, title) {
+            const payload = { path, title, event: true };
+            if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+                try {
+                    window.goatcounter.count(payload);
+                } catch (e) {}
+                return;
+            }
+            if (pendingTelemetryEvents.length < 25) {
+                pendingTelemetryEvents.push(payload);
+            }
+            if (!telemetryFlushAttached) {
+                telemetryFlushAttached = true;
+                const gcScript = document.getElementById('goatcounter-script');
+                if (gcScript) {
+                    gcScript.addEventListener('load', flushPendingTelemetryEvents, { once: true });
+                }
+                setTimeout(flushPendingTelemetryEvents, 1500);
+            }
+        }
+
         const VALID_TABS = ['exec-brief', 'wire', 'what-to-watch', 'post-summary', 'live-games', 'roster', 'teu', 'legends', 'watchlist'];
 
         // Tab Switcher with URL Hash Routing & GoatCounter Telemetry
@@ -2173,14 +2207,7 @@
                 }
             }
 
-            // GoatCounter Telemetry Event
-            if (window.goatcounter && typeof window.goatcounter.count === 'function') {
-                window.goatcounter.count({
-                    path: 'tab-' + tabId,
-                    title: 'Tab: ' + tabId,
-                    event: true
-                });
-            }
+            trackEvent('tab-' + tabId, 'Tab: ' + tabId);
 
             safeCreateIcons();
             window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -3185,6 +3212,7 @@
             } catch (e) {}
 
             activeStorylines = [...customStorylines, ...STORYLINES];
+            trackEvent('custom-story-add', 'Custom Storyline Added');
             if (headlineEl) headlineEl.value = '';
             if (descEl) descEl.value = '';
             closeCustomStoryModal();
@@ -3761,14 +3789,18 @@
 
         function toggleWatchlist(playerId) {
             const idx = watchlist.indexOf(playerId);
+            let added = false;
             if (idx > -1) {
                 watchlist.splice(idx, 1);
             } else {
                 watchlist.push(playerId);
+                added = true;
             }
             try {
                 localStorage.setItem('iowa_nfl_watchlist', JSON.stringify(watchlist));
             } catch (e) {}
+
+            trackEvent(added ? 'watchlist-add' : 'watchlist-remove', added ? 'Watchlist: Add' : 'Watchlist: Remove');
 
             refreshAllWatchlistViews();
 
@@ -3911,13 +3943,7 @@
             if (modal) modal.classList.remove('hidden');
             syncModalBodyLock();
 
-            if (window.goatcounter && typeof window.goatcounter.count === 'function') {
-                window.goatcounter.count({
-                    path: 'player-' + playerId,
-                    title: 'Player: ' + player.name,
-                    event: true
-                });
-            }
+            trackEvent('player-' + playerId, 'Player: ' + player.name);
 
             safeCreateIcons();
         }
