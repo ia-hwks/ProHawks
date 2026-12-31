@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prohawks.netlify.app/sitemap.xml
